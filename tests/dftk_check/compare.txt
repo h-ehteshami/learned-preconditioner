@@ -1,0 +1,31 @@
+48 cells; densities max|Δρ|/max ρ: median 3.9e-07, max 2.2e-02
+  mean ours kerker:0.5               25.33
+  mean ours ldos                     10.42
+  mean ours ldos_diel                10.90
+  mean DFTK kerker:0.5               37.85
+  mean DFTK ldos                     15.96
+  mean DFTK ldos_diel                15.83
+  mean DFTK ldos_dftk_default        19.75
+  mean DFTK kerker:0.5+tight         28.35
+  mean DFTK ldos+tight               14.27
+  mean DFTK ldos_diel+tight          13.77
+  failures (100): {'DFTK kerker:0.5': 4, 'DFTK ldos': 1, 'DFTK ldos+tight': 1, 'DFTK ldos_dftk_default': 3, 'DFTK ldos_diel': 1, 'DFTK ldos_diel+tight': 1}
+--- dftk_minus_ours
+  kerker:0.5                     +12.52 [+8.81, +16.71]  0/47/1  pW=2.3e-09
+  kerker:0.5+tight                +3.02 [+2.02, +4.17]  4/36/8  pW=5.3e-07
+  ldos                            +5.54 [+3.42, +8.98]  1/46/1  pW=2.7e-08
+  ldos+tight                      +3.85 [+1.65, +7.42]  2/41/5  pW=2.5e-07
+  ldos_diel                       +4.94 [+2.88, +8.50]  2/45/1  pW=3.5e-09
+  ldos_diel+tight                 +2.88 [+0.79, +6.54]  6/30/12  pW=0.00024
+--- ranking
+  ours: ldos - kerker            -14.92 [-18.52, -11.58]  47/1/0  pW=6e-09
+  ours: ldos_diel - ldos          +0.48 [-0.10, +0.94]  4/29/15  pW=0.00029
+  DFTK: ldos - kerker            -21.90 [-29.21, -15.52]  45/1/2  pW=1.6e-08
+  DFTK: ldos_diel - ldos          -0.12 [-0.67, +0.35]  13/19/16  pW=1
+  DFTK tight: ldos - kerker      -14.08 [-18.71, -9.23]  46/1/1  pW=4.3e-08
+  DFTK tight: ldos_diel - ldos    -0.50 [-1.00, -0.06]  16/11/21  pW=0.088
+--- by kind (mean iterations)
+  ins_vac        ours K  31.8  ours L  11.4  ours LD  12.6  DFTK K  53.4  DFTK L  16.1  DFTK LD  15.2
+  metal_ins      ours K  20.2  ours L  13.1  ours LD  12.8  DFTK K  24.9  DFTK L  15.8  DFTK LD  15.5
+  metal_ins_vac  ours K  31.9  ours L  11.7  ours LD  12.2  DFTK K  50.2  DFTK L  21.0  DFTK LD  21.7
+  metal_vac      ours K  17.4  ours L   5.5  ours LD   6.1  DFTK K  22.9  DFTK L  10.9  DFTK LD  10.9

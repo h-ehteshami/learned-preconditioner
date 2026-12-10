@@ -1,0 +1,1077 @@
+{
+ "model": "gpaw",
+ "thresholds": {
+  "charge": 1e-09,
+  "n_cons": 1e-08,
+  "positivity": -1e-10,
+  "uniform": 1e-06,
+  "gap_dos": 0.02,
+  "symmetry": 1e-06,
+  "vac_decay": 0.01,
+  "vacuum_zero": 1e-12,
+  "precond_rho": 1e-06,
+  "precond_mu": 1e-06,
+  "bg_gpaw": 1e-06,
+  "gpaw_rho": 0.001,
+  "gpaw_mu": 0.0001,
+  "gpaw_eps": 0.0001
+ },
+ "results": {
+  "M": {
+   "background": {
+    "integral of rho_plus = intended charge": {
+     "value": 0.0,
+     "threshold": 1e-09,
+     "passed": true,
+     "note": ""
+    },
+    "rho_plus = GPAW background": {
+     "value": 1.9619260301298549e-16,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "gpaw": {
+    "E_cut 3 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 1.8960953118865317e-07,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 1.1219681309015961e-08,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 1.242572227055927e-08,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 1.6572142492128228e-07,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 1.1224051618685671e-08,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 1.2289011086519253e-08,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "physics": {
+    "bulk metal: rho = n0 everywhere": {
+     "value": 5.5595097915789705e-12,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "metal: DOS(E_F) > 0 (states/Ha)": {
+     "value": 32.584428985065664,
+     "threshold": 0.0,
+     "passed": true,
+     "note": "threshold is a lower bound (1 state/Ha)"
+    }
+   },
+   "precond": {
+    "ldos: converged (iterations)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: rho = rho(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: mu = mu(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: converged (iterations)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "learned: rho = rho(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: mu = mu(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: converged (iterations)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: rho = rho(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: mu = mu(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "kerker 0.5: converged (iterations)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "scf": {
+    "converged (Kerker 0.5, tol 1e-9)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": "value = iterations"
+    },
+    "integral of rho = N_e": {
+     "value": 3.552713678800501e-15,
+     "threshold": 1e-08,
+     "passed": true,
+     "note": ""
+    },
+    "min rho >= 0": {
+     "value": 0.008841941282834687,
+     "threshold": -1e-10,
+     "passed": true,
+     "note": ""
+    }
+   }
+  },
+  "I": {
+   "background": {
+    "integral of rho_plus = intended charge": {
+     "value": 0.0,
+     "threshold": 1e-09,
+     "passed": true,
+     "note": ""
+    },
+    "rho_plus = GPAW background": {
+     "value": 3.4983502313511203e-13,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "gpaw": {
+    "E_cut 3 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 0.00022597033950621406,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 4.977578631604196e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 5.124231718178773e-05,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 1.0723459208325384e-05,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 8.818959762457723e-08,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 6.080806900232716e-07,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "physics": {
+    "insulator: band gap around E_F (Ha)": {
+     "value": 0.4483725981599308,
+     "threshold": 0.1,
+     "passed": true,
+     "note": "threshold is a lower bound"
+    },
+    "insulator: DOS(E_F) / DOS_metal(E_F), per electron": {
+     "value": 0.001386430422557795,
+     "threshold": 0.02,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "precond": {
+    "ldos: converged (iterations)": {
+     "value": 10.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: rho = rho(Kerker)": {
+     "value": 5.2829087955605776e-11,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: mu = mu(Kerker)": {
+     "value": 2.252309450057055e-12,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: converged (iterations)": {
+     "value": 20.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "learned: rho = rho(Kerker)": {
+     "value": 4.546474595310091e-11,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: mu = mu(Kerker)": {
+     "value": 5.259126467649367e-13,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: converged (iterations)": {
+     "value": 16.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: rho = rho(Kerker)": {
+     "value": 2.1647701042083843e-11,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: mu = mu(Kerker)": {
+     "value": 5.458966612081895e-13,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "kerker 0.5: converged (iterations)": {
+     "value": 13.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "scf": {
+    "converged (Kerker 0.5, tol 1e-9)": {
+     "value": 13.0,
+     "threshold": 300,
+     "passed": true,
+     "note": "value = iterations"
+    },
+    "integral of rho = N_e": {
+     "value": 3.552713678800501e-15,
+     "threshold": 1e-08,
+     "passed": true,
+     "note": ""
+    },
+    "min rho >= 0": {
+     "value": 0.00037259612311947056,
+     "threshold": -1e-10,
+     "passed": true,
+     "note": ""
+    }
+   }
+  },
+  "V": {
+   "background": {
+    "integral of rho_plus = intended charge": {
+     "value": 0.0,
+     "threshold": 1e-09,
+     "passed": true,
+     "note": ""
+    },
+    "rho_plus = GPAW background": {
+     "value": null,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": "no GPAW run (empty cell)"
+    }
+   },
+   "gpaw": {
+    "E_cut 3 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": null,
+     "threshold": 0.001,
+     "passed": true,
+     "note": "no GPAW run (empty cell)"
+    },
+    "E_cut 3 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": null,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": "no GPAW run (empty cell)"
+    },
+    "E_cut 3 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": null,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": "no GPAW run (empty cell)"
+    },
+    "E_cut 6 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": null,
+     "threshold": 0.001,
+     "passed": true,
+     "note": "no GPAW run (empty cell)"
+    },
+    "E_cut 6 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": null,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": "no GPAW run (empty cell)"
+    },
+    "E_cut 6 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": null,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": "no GPAW run (empty cell)"
+    }
+   },
+   "physics": {
+    "empty cell: no charge, rho = 0": {
+     "value": 0.0,
+     "threshold": 1e-12,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "precond": {
+    "ldos: converged (iterations)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: rho = rho(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: mu = mu(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: converged (iterations)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "learned: rho = rho(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: mu = mu(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: converged (iterations)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: rho = rho(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: mu = mu(Kerker)": {
+     "value": 0.0,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "kerker 0.5: converged (iterations)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "scf": {
+    "converged (Kerker 0.5, tol 1e-9)": {
+     "value": 1.0,
+     "threshold": 300,
+     "passed": true,
+     "note": "value = iterations"
+    },
+    "integral of rho = N_e": {
+     "value": 0.0,
+     "threshold": 1e-08,
+     "passed": true,
+     "note": ""
+    },
+    "min rho >= 0": {
+     "value": 0.0,
+     "threshold": -1e-10,
+     "passed": true,
+     "note": ""
+    }
+   }
+  },
+  "M+I": {
+   "background": {
+    "integral of rho_plus = intended charge": {
+     "value": 1.7763568394002505e-15,
+     "threshold": 1e-09,
+     "passed": true,
+     "note": ""
+    },
+    "rho_plus = GPAW background": {
+     "value": 3.551086872245794e-13,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "gpaw": {
+    "E_cut 3 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 0.0003815435765606096,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 5.793192975001027e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 6.706648439891438e-05,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 1.4223986550772155e-05,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 6.069233902089577e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 7.0328060207680565e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "physics": {
+    "metal: DOS(E_F) > 0 (states/Ha)": {
+     "value": 35.20118533114483,
+     "threshold": 0.0,
+     "passed": true,
+     "note": "threshold is a lower bound (1 state/Ha)"
+    }
+   },
+   "precond": {
+    "ldos: converged (iterations)": {
+     "value": 37.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: rho = rho(Kerker)": {
+     "value": 1.3755196694427262e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: mu = mu(Kerker)": {
+     "value": 7.140409929995428e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: converged (iterations)": {
+     "value": 17.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "learned: rho = rho(Kerker)": {
+     "value": 1.423687157705236e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: mu = mu(Kerker)": {
+     "value": 6.685908493508919e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: converged (iterations)": {
+     "value": 16.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: rho = rho(Kerker)": {
+     "value": 1.6292009942792814e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: mu = mu(Kerker)": {
+     "value": 6.310338362958134e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "kerker 0.5: converged (iterations)": {
+     "value": 17.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "scf": {
+    "converged (Kerker 0.5, tol 1e-9)": {
+     "value": 17.0,
+     "threshold": 300,
+     "passed": true,
+     "note": "value = iterations"
+    },
+    "integral of rho = N_e": {
+     "value": 5.329070518200751e-15,
+     "threshold": 1e-08,
+     "passed": true,
+     "note": ""
+    },
+    "min rho >= 0": {
+     "value": 0.000586204940671552,
+     "threshold": -1e-10,
+     "passed": true,
+     "note": ""
+    }
+   }
+  },
+  "M+V": {
+   "background": {
+    "integral of rho_plus = intended charge": {
+     "value": 1.7763568394002505e-15,
+     "threshold": 1e-09,
+     "passed": true,
+     "note": ""
+    },
+    "rho_plus = GPAW background": {
+     "value": 5.467943735123185e-16,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "gpaw": {
+    "E_cut 3 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 2.987470631783416e-06,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 2.7496730641979328e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 2.6378072011806752e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 2.9007850881910457e-06,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 2.7952496489819234e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 2.674560062615461e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "physics": {
+    "metal: DOS(E_F) > 0 (states/Ha)": {
+     "value": 30.746594466821577,
+     "threshold": 0.0,
+     "passed": true,
+     "note": "threshold is a lower bound (1 state/Ha)"
+    },
+    "mirror symmetry of rho(z)": {
+     "value": 4.344591683713974e-13,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "vacuum: rho(mid-vacuum) / max rho": {
+     "value": 0.0014656316181542329,
+     "threshold": 0.01,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "precond": {
+    "ldos: converged (iterations)": {
+     "value": 10.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: rho = rho(Kerker)": {
+     "value": 7.224479665569006e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: mu = mu(Kerker)": {
+     "value": 2.631660167562444e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: converged (iterations)": {
+     "value": 11.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "learned: rho = rho(Kerker)": {
+     "value": 5.9766480068124244e-09,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: mu = mu(Kerker)": {
+     "value": 5.05582500864854e-09,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: converged (iterations)": {
+     "value": 12.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: rho = rho(Kerker)": {
+     "value": 3.2349454149403175e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: mu = mu(Kerker)": {
+     "value": 6.156231080467478e-11,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "kerker 0.5: converged (iterations)": {
+     "value": 17.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "scf": {
+    "converged (Kerker 0.5, tol 1e-9)": {
+     "value": 17.0,
+     "threshold": 300,
+     "passed": true,
+     "note": "value = iterations"
+    },
+    "integral of rho = N_e": {
+     "value": 8.881784197001252e-16,
+     "threshold": 1e-08,
+     "passed": true,
+     "note": ""
+    },
+    "min rho >= 0": {
+     "value": 1.3676180598027795e-05,
+     "threshold": -1e-10,
+     "passed": true,
+     "note": ""
+    }
+   }
+  },
+  "I+V": {
+   "background": {
+    "integral of rho_plus = intended charge": {
+     "value": 8.881784197001252e-16,
+     "threshold": 1e-09,
+     "passed": true,
+     "note": ""
+    },
+    "rho_plus = GPAW background": {
+     "value": 3.500261625953849e-13,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "gpaw": {
+    "E_cut 3 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 0.0002772557181902918,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 1.1000818749939967e-05,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 5.242958237369755e-05,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 9.644256756759863e-06,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 2.708749842761371e-07,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 9.608680353462296e-07,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "physics": {
+    "insulator: band gap around E_F (Ha)": {
+     "value": 0.4301804172853226,
+     "threshold": 0.1,
+     "passed": true,
+     "note": "threshold is a lower bound"
+    },
+    "insulator: DOS(E_F) / DOS_metal(E_F), per electron": {
+     "value": 0.001203645694315065,
+     "threshold": 0.02,
+     "passed": true,
+     "note": ""
+    },
+    "mirror symmetry of rho(z)": {
+     "value": 2.1510229062116027e-15,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "vacuum: rho(mid-vacuum) / max rho": {
+     "value": 7.221509742573038e-05,
+     "threshold": 0.01,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "precond": {
+    "ldos: converged (iterations)": {
+     "value": 11.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: rho = rho(Kerker)": {
+     "value": 2.178842536911286e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: mu = mu(Kerker)": {
+     "value": 2.8891278258669217e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: converged (iterations)": {
+     "value": 21.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "learned: rho = rho(Kerker)": {
+     "value": 1.834698713161172e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: mu = mu(Kerker)": {
+     "value": 2.313779168261476e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: converged (iterations)": {
+     "value": 22.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: rho = rho(Kerker)": {
+     "value": 1.7844064348582033e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: mu = mu(Kerker)": {
+     "value": 1.7882728631235523e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "kerker 0.5: converged (iterations)": {
+     "value": 18.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "scf": {
+    "converged (Kerker 0.5, tol 1e-9)": {
+     "value": 18.0,
+     "threshold": 300,
+     "passed": true,
+     "note": "value = iterations"
+    },
+    "integral of rho = N_e": {
+     "value": 3.552713678800501e-15,
+     "threshold": 1e-08,
+     "passed": true,
+     "note": ""
+    },
+    "min rho >= 0": {
+     "value": 1.3154636800310356e-06,
+     "threshold": -1e-10,
+     "passed": true,
+     "note": ""
+    }
+   }
+  },
+  "M+I+V": {
+   "background": {
+    "integral of rho_plus = intended charge": {
+     "value": 0.0,
+     "threshold": 1e-09,
+     "passed": true,
+     "note": ""
+    },
+    "rho_plus = GPAW background": {
+     "value": 3.5374198350877564e-13,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "gpaw": {
+    "E_cut 3 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 0.0003268394384173626,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 3.0881958913431262e-06,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 3 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 6.616334328835016e-05,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|rho - rho_GPAW| / max rho": {
+     "value": 1.2536206186589857e-05,
+     "threshold": 0.001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: |mu - mu_GPAW| (Ha)": {
+     "value": 1.73205440995583e-05,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    },
+    "E_cut 6 Ha: max|eps - eps_GPAW| (Ha), occupied + 2": {
+     "value": 1.477488964279905e-05,
+     "threshold": 0.0001,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "physics": {
+    "metal: DOS(E_F) > 0 (states/Ha)": {
+     "value": 29.49587872420578,
+     "threshold": 0.0,
+     "passed": true,
+     "note": "threshold is a lower bound (1 state/Ha)"
+    },
+    "vacuum: rho(mid-vacuum) / max rho": {
+     "value": 0.00018610163069961174,
+     "threshold": 0.01,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "precond": {
+    "ldos: converged (iterations)": {
+     "value": 39.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: rho = rho(Kerker)": {
+     "value": 1.9996364561770803e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "ldos: mu = mu(Kerker)": {
+     "value": 7.275302582598897e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: converged (iterations)": {
+     "value": 36.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "learned: rho = rho(Kerker)": {
+     "value": 2.789983373545975e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "learned: mu = mu(Kerker)": {
+     "value": 4.414576482147936e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: converged (iterations)": {
+     "value": 16.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: rho = rho(Kerker)": {
+     "value": 2.311771645258718e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "handover learned: mu = mu(Kerker)": {
+     "value": 7.92459986520555e-10,
+     "threshold": 1e-06,
+     "passed": true,
+     "note": ""
+    },
+    "kerker 0.5: converged (iterations)": {
+     "value": 27.0,
+     "threshold": 300,
+     "passed": true,
+     "note": ""
+    }
+   },
+   "scf": {
+    "converged (Kerker 0.5, tol 1e-9)": {
+     "value": 27.0,
+     "threshold": 300,
+     "passed": true,
+     "note": "value = iterations"
+    },
+    "integral of rho = N_e": {
+     "value": 5.329070518200751e-15,
+     "threshold": 1e-08,
+     "passed": true,
+     "note": ""
+    },
+    "min rho >= 0": {
+     "value": 3.5673663012905446e-06,
+     "threshold": -1e-10,
+     "passed": true,
+     "note": ""
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,346 @@
+
+  ___ ___ ___ _ _ _  
+ |   |   |_  | | | | 
+ | | | | | . | | | | 
+ |__ |  _|___|_____|  26.7.0
+ |___|_|             
+
+User:   <redacted>
+Date:   Thu Nov 19 00:31:29 2026
+Arch:   arm64
+Pid:    78710
+CWD:    <project root>
+units:  Angstrom and eV
+cores:  1
+OpenMP: True
+
+Versions:
+  Python: 3.12.16
+  ASE:    3.29.0
+  Numpy:  2.5.5
+  Scipy:  1.18.1
+  Libxc:  7.1.2
+
+Paths:
+  gpaw:  <gpaw_ref env>/lib/python3.12/site-packages/gpaw
+  _gpaw: <gpaw_ref env>/lib/python3.12/site-packages/
+        _gpaw.cpython-312-darwin.so
+  ase:   <gpaw_ref env>/lib/python3.12/site-packages/ase
+  numpy: <gpaw_ref env>/lib/python3.12/site-packages/numpy
+  scipy: <gpaw_ref env>/lib/python3.12/site-packages/scipy
+
+Git-hashes:
+
+OMP_NUM_THREADS: 4
+
+Input parameters:
+  background_charge: {charge: 11.094679449009076}
+  convergence: {density: 1e-08,
+                eigenstates: 1e-10}
+  eigensolver: cg
+  external: {name: GaussianWells}
+  gpts: [ 9  9 77]
+  kpts: {size: (3, 3, 1)}
+  maxiter: 500
+  mode: {ecut: 81.63415807310173,
+         name: pw}
+  nbands: 18
+  occupations: {name: fermi-dirac,
+                width: 0.8163415807310173}
+  xc: LDA_X+LDA_C_CHACHIYO
+
+System changes: positions, numbers, cell, pbc, initial_charges, initial_magmoms 
+
+Initialize ...
+
+species:
+Reference energy: 0.000000  # eV
+
+Spin-paired calculation
+
+Convergence criteria:
+ Maximum [total energy] change in last 3 cyles: 0.0005 eV / valence electron
+ Maximum integral of absolute [dens]ity change: 1e-08 electrons / valence electron
+ Maximum integral of absolute [eigenst]ate change: 1e-10 eV^2 / valence electron
+ Maximum number of scf [iter]ations: 500
+ (Square brackets indicate name in SCF output, whereas a 'c' in
+ the SCF output indicates the quantity has converged.)
+
+Symmetries present (total): 1
+
+  ( 1  0  0)
+  ( 0  1  0)
+  ( 0  0  1)
+
+9 k-points: 3 x 3 x 1 Monkhorst-Pack grid
+5 k-points in the irreducible part of the Brillouin zone
+       k-points in crystal coordinates                weights
+   0:     0.00000000    0.00000000    0.00000000          1/9
+   1:     0.00000000    0.33333333    0.00000000          2/9
+   2:     0.33333333   -0.33333333    0.00000000          2/9
+   3:     0.33333333    0.00000000    0.00000000          2/9
+   4:     0.33333333    0.33333333    0.00000000          2/9
+
+Wave functions: Plane wave expansion
+  Cutoff energy: 81.634 eV
+  Number of coefficients (min, max): 259, 297
+  Pulay-stress correction: 0.000000 eV/Ang^3 (de/decut=0.000000)
+  Using FFTW library
+  ScaLapack parameters: grid=1x1, blocksize=None
+  Wavefunction extrapolation:
+    Improved wavefunction reuse through dual PAW basis 
+
+Occupation numbers: Fermi-Dirac:
+  width: 0.8163  # eV
+ 
+
+Eigensolver
+   CG(niter=4, rtol=3.0e-01) 
+
+Densities:
+  Coarse grid: 9*9*77 grid
+  Fine grid: 18*18*154 grid
+  Total Charge: 0.000000 
+
+Density mixing:
+  Method: separate
+  Backend: msr1
+  Linear mixing parameter: 0.05
+  old densities: 10
+  Width of damping distribution: 1.1
+  Damping of long wavelength oscillations: 20 
+
+Hamiltonian:
+  XC and Coulomb potentials evaluated on a 18*18*154 grid
+  Using the LDA_X+LDA_C_CHACHIYO Exchange-Correlation functional
+  External potential:
+    <__main__.GaussianWells object at 0x11765f380>
+ 
+
+Memory estimate:
+  Process memory now: 141.00 MiB
+  Calculator: 3.77 MiB
+    Density: 2.19 MiB
+      Arrays: 1.24 MiB
+      Localized functions: 0.00 MiB
+      Mixer: 0.95 MiB
+    Hamiltonian: 0.81 MiB
+      Arrays: 0.81 MiB
+      XC: 0.00 MiB
+      Poisson: 0.00 MiB
+      vbar: 0.00 MiB
+    Wavefunctions: 0.77 MiB
+      Arrays psit_nG: 0.41 MiB
+      Eigensolver: 0.10 MiB
+      Projections: 0.00 MiB
+      Projectors: 0.00 MiB
+      PW-descriptor: 0.26 MiB
+
+Total number of cores used: 1
+OpenMP threads: 4
+
+Number of atoms: 0
+Number of atomic orbitals: 0
+Number of bands in calculation: 18
+Number of valence electrons: 11.094679449009076
+Bands to converge: occupied
+
+... initialized
+
+Initializing position-dependent things.
+
+Density initialized from atomic densities
+Creating initial wave functions:
+  18 bands from random numbers
+
+   .------.  
+  /|      |  
+ * |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | |      |  
+ | .------.  
+ |/      /   
+ *------*    
+
+Atomic positions and initial magnetic moments
+
+Positions:
+
+Unit cell:
+           periodic     x           y           z      points  spacing
+  1. axis:    yes    2.645886    0.000000    0.000000     9     0.2940
+  2. axis:    yes    0.000000    2.645886    0.000000     9     0.2940
+  3. axis:    yes    0.000000    0.000000   24.342152    77     0.3161
+
+  Lengths:   2.645886   2.645886  24.342152
+  Angles:   90.000000  90.000000  90.000000
+
+Effective grid spacing dv^(1/3) = 0.3012
+
+iter:   1 00:31:29 -1067.365104
+iter:   2 00:31:30 -1132.360766   +2.67  +0.15
+iter:   3 00:31:30  -859.841812   +1.33  +0.18
+iter:   4 00:31:30   -43.423669   +2.32  +0.17
+iter:   5 00:31:30   -93.386969   +2.05  +0.07
+iter:   6 00:31:30   -63.308294   +1.06  -0.04
+iter:   7 00:31:30   -61.802220   +1.14  -0.04
+iter:   8 00:31:30  -658.219435   +2.71  +0.01
+iter:   9 00:31:30  -657.838650   +2.26  +0.09
+iter:  10 00:31:30  -705.136149   +1.37  +0.17
+iter:  11 00:31:30  -612.822560   +0.31  +0.29
+iter:  12 00:31:30  -727.809701   -0.29  +0.28
+iter:  13 00:31:30  -388.240343   -0.35  +0.29
+iter:  14 00:31:30   -53.310580   +1.23  +0.26
+iter:  15 00:31:30    37.376421   +2.30  +0.21
+iter:  16 00:31:30   -20.979186   +1.91  -0.37
+iter:  17 00:31:30    -8.321468   +1.15  -0.24
+iter:  18 00:31:30    -2.771708   +0.30  -0.37
+iter:  19 00:31:30    -9.469190   -0.22  -0.45
+iter:  20 00:31:30     0.289094   -0.70  -0.34
+iter:  21 00:31:30     0.200612   -0.49  -0.72
+iter:  22 00:31:30    -0.398856   -0.71  -0.77
+iter:  23 00:31:30    -0.493384   -1.10  -0.81
+iter:  24 00:31:30     0.539568   -1.43  -0.91
+iter:  25 00:31:30     0.578179   -1.93  -1.26
+iter:  26 00:31:30     0.599534   -2.64  -1.82
+iter:  27 00:31:30     0.627137   -3.42  -2.04
+iter:  28 00:31:31     0.626946   -4.05  -2.35
+iter:  29 00:31:31     0.642417   -3.90  -2.52
+iter:  30 00:31:31     0.631389   -4.72  -2.54
+iter:  31 00:31:31     0.630903   -5.71  -3.21
+iter:  32 00:31:31     0.630452c  -6.48  -3.70
+iter:  33 00:31:31     0.630873c  -7.09  -3.81
+iter:  34 00:31:31     0.631038c  -7.91  -4.54
+iter:  35 00:31:31     0.630983c  -8.62  -4.66
+iter:  36 00:31:31     0.630959c  -9.16  -5.11
+iter:  37 00:31:31     0.630963c  -9.65  -5.71
+iter:  38 00:31:31     0.630962c -10.27c -6.13
+iter:  39 00:31:31     0.630962c -10.51c -6.51
+iter:  40 00:31:31     0.630962c -11.01c -6.73
+iter:  41 00:31:31     0.630962c -11.15c -7.08
+iter:  42 00:31:31     0.630962c -11.41c -7.58
+iter:  43 00:31:31     0.630962c -11.46c -8.30c
+
+Converged after 43 iterations.
+
+Dipole moment: (-0.000000, 0.000000, -0.851743) |e|*Ang
+
+Energy contributions relative to reference atoms: (reference = 0.000000)
+
+Kinetic:       +126.710021
+Potential:       +3.397670
+External:       -39.742069
+XC:             -88.517856
+Entropy (-ST):   -2.433609
+Local:           +0.000000
+SIC:             +0.000000
+--------------------------
+Free energy:     -0.585842
+Extrapolated:    +0.630962
+
+Showing only first 2 kpts
+ Kpt  Band  Eigenvalues  Occupancy
+  0     3    -15.81741    2.00000
+  0     4     -9.96993    1.99415
+  0     5     -8.54949    1.96711
+  0     6     -6.40440    1.62410
+
+  1     3    -15.07825    1.99999
+  1     4     -7.58937    1.89716
+  1     5     -6.19788    1.54074
+  1     6     -4.16664    0.43584
+
+
+Fermi level: -5.20978
+
+No gap
+No difference between direct/indirect transitions
+Timing:                              incl.     excl.
+-----------------------------------------------------------
+Hamiltonian:                         0.030     0.029   1.8% ||
+ Atomic:                             0.000     0.000   0.0% |
+  XC Correction:                     0.000     0.000   0.0% |
+ Calculate atomic Hamiltonians:      0.000     0.000   0.0% |
+ Communicate:                        0.000     0.000   0.0% |
+ Initialize Hamiltonian:             0.000     0.000   0.0% |
+ Poisson:                            0.000     0.000   0.0% |
+ XC 3D grid:                         0.001     0.001   0.1% |
+LCAO initialization:                 0.002     0.000   0.0% |
+ LCAO eigensolver:                   0.000     0.000   0.0% |
+  Calculate projections:             0.000     0.000   0.0% |
+  DenseAtomicCorrection:             0.000     0.000   0.0% |
+  Distribute overlap matrix:         0.000     0.000   0.0% |
+  Orbital Layouts:                   0.000     0.000   0.0% |
+  Potential matrix:                  0.000     0.000   0.0% |
+  Sum over cells:                    0.000     0.000   0.0% |
+ LCAO to grid:                       0.001     0.001   0.1% |
+ Set positions (LCAO WFS):           0.000     0.000   0.0% |
+  Basic WFS set positions:           0.000     0.000   0.0% |
+  Basis functions set positions:     0.000     0.000   0.0% |
+  P tci:                             0.000     0.000   0.0% |
+  ST tci:                            0.000     0.000   0.0% |
+  mktci:                             0.000     0.000   0.0% |
+PWDescriptor:                        0.030     0.030   1.8% ||
+SCF-cycle:                           1.395     0.037   2.2% ||
+ CG:                                 1.156     0.257  15.7% |-----|
+  Apply H:                           0.454     0.440  26.9% |----------|
+   HMM T:                            0.015     0.015   0.9% |
+  CG: orthonormalize:                0.217     0.165  10.1% |---|
+   CG: overlap:                      0.050     0.050   3.1% ||
+   CG: overlap2:                     0.002     0.002   0.1% |
+  Subspace diag:                     0.228     0.001   0.1% |
+   calc_h_matrix:                    0.198     0.011   0.7% |
+    Apply H:                         0.187     0.182  11.2% |---|
+     HMM T:                          0.005     0.005   0.3% |
+   diagonalize:                      0.011     0.011   0.7% |
+   rotate_psi:                       0.017     0.017   1.0% |
+ Density:                            0.154     0.000   0.0% |
+  Atomic density matrices:           0.002     0.002   0.1% |
+  Mix:                               0.063     0.063   3.9% |-|
+  Multipole moments:                 0.000     0.000   0.0% |
+  Pseudo density:                    0.089     0.089   5.4% |-|
+   Symmetrize density:               0.000     0.000   0.0% |
+ Hamiltonian:                        0.048     0.002   0.1% |
+  Atomic:                            0.002     0.002   0.1% |
+   XC Correction:                    0.000     0.000   0.0% |
+  Calculate atomic Hamiltonians:     0.002     0.002   0.1% |
+  Communicate:                       0.000     0.000   0.0% |
+  Poisson:                           0.001     0.001   0.0% |
+  XC 3D grid:                        0.041     0.041   2.5% ||
+ Orthonormalize:                     0.001     0.000   0.0% |
+  calc_s_matrix:                     0.000     0.000   0.0% |
+  inverse-cholesky:                  0.000     0.000   0.0% |
+  projections:                       0.000     0.000   0.0% |
+  rotate_psi_s:                      0.000     0.000   0.0% |
+Set symmetry:                        0.000     0.000   0.0% |
+Other:                               0.174     0.174  10.7% |---|
+-----------------------------------------------------------
+Total:                                         1.631 100.0%
+
+Memory usage: 144.86 MiB
+Date: Thu Nov 19 00:31:31 2026

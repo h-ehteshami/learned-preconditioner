@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+logs/
+figures/
+results/converged/
+results/frag/
+results/frag_ldos/
+results/frag_ldos_kT*/
+results/test_traj/
+tests/dftk_check/cells/
+tests/dftk_check/export.log

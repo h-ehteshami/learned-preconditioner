@@ -1,0 +1,9 @@
+# Conda environment: conda env create -f environment.yml
+name: learned-precond
+channels: [conda-forge]
+dependencies:
+  - python=3.13
+  - numpy=2.4
+  - scipy=1.17
+  - pytorch=2.9
+  - matplotlib=3.10

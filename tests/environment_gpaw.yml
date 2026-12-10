@@ -1,0 +1,10 @@
+# Conda environment for tests/gpaw_reference.py only: conda env create -f tests/environment_gpaw.yml
+name: gpaw_ref
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - gpaw=26.7.0=*nompi*
+  - ase=3.29.0
+  - libxc=7.1.2
+  - numpy=2.5
+  - scipy=1.18

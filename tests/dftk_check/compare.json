@@ -1,0 +1,220 @@
+{
+ "n_cells": 48,
+ "drho_max": 0.021996498870436275,
+ "drho_median": 3.9170520163714037e-07,
+ "mean": {
+  "ours kerker:0.5": 25.333333333333332,
+  "ours ldos": 10.416666666666666,
+  "ours ldos_diel": 10.895833333333334,
+  "DFTK kerker:0.5": 37.854166666666664,
+  "DFTK ldos": 15.958333333333334,
+  "DFTK ldos_diel": 15.833333333333334,
+  "DFTK ldos_dftk_default": 19.75,
+  "DFTK kerker:0.5+tight": 28.354166666666668,
+  "DFTK ldos+tight": 14.270833333333334,
+  "DFTK ldos_diel+tight": 13.770833333333334
+ },
+ "dftk_minus_ours": {
+  "kerker:0.5": {
+   "n": 48,
+   "mean_diff": 12.520833333333334,
+   "ci95": [
+    8.8125,
+    16.708854166666658
+   ],
+   "better": 0,
+   "worse": 47,
+   "equal": 1,
+   "wilcoxon_p": 2.3034059109941824e-09,
+   "sign_p": 1.4210854715202004e-14
+  },
+  "kerker:0.5+tight": {
+   "n": 48,
+   "mean_diff": 3.0208333333333335,
+   "ci95": [
+    2.0208333333333335,
+    4.166666666666667
+   ],
+   "better": 4,
+   "worse": 36,
+   "equal": 8,
+   "wilcoxon_p": 5.29224500764851e-07,
+   "sign_p": 1.8570244719740003e-07
+  },
+  "ldos": {
+   "n": 48,
+   "mean_diff": 5.541666666666667,
+   "ci95": [
+    3.4166666666666665,
+    8.979687499999992
+   ],
+   "better": 1,
+   "worse": 46,
+   "equal": 1,
+   "wilcoxon_p": 2.7331980580429605e-08,
+   "sign_p": 6.821210263296962e-13
+  },
+  "ldos+tight": {
+   "n": 48,
+   "mean_diff": 3.8541666666666665,
+   "ci95": [
+    1.6458333333333333,
+    7.416666666666667
+   ],
+   "better": 2,
+   "worse": 41,
+   "equal": 5,
+   "wilcoxon_p": 2.504657132701036e-07,
+   "sign_p": 2.1532287064474076e-10
+  },
+  "ldos_diel": {
+   "n": 48,
+   "mean_diff": 4.9375,
+   "ci95": [
+    2.875,
+    8.5
+   ],
+   "better": 2,
+   "worse": 45,
+   "equal": 1,
+   "wilcoxon_p": 3.4962461477638084e-09,
+   "sign_p": 1.6044054973463062e-11
+  },
+  "ldos_diel+tight": {
+   "n": 48,
+   "mean_diff": 2.875,
+   "ci95": [
+    0.7916666666666666,
+    6.541666666666667
+   ],
+   "better": 6,
+   "worse": 30,
+   "equal": 12,
+   "wilcoxon_p": 0.00024412824795706748,
+   "sign_p": 6.960169412195683e-05
+  }
+ },
+ "ranking": {
+  "ours: ldos - kerker": {
+   "n": 48,
+   "mean_diff": -14.916666666666666,
+   "ci95": [
+    -18.520833333333332,
+    -11.582812500000008
+   ],
+   "better": 47,
+   "worse": 1,
+   "equal": 0,
+   "wilcoxon_p": 5.979304601698443e-09,
+   "sign_p": 3.481659405224491e-13
+  },
+  "ours: ldos_diel - ldos": {
+   "n": 48,
+   "mean_diff": 0.4791666666666667,
+   "ci95": [
+    -0.10416666666666667,
+    0.9375
+   ],
+   "better": 4,
+   "worse": 29,
+   "equal": 15,
+   "wilcoxon_p": 0.00029214143010920687,
+   "sign_p": 1.0928604751825333e-05
+  },
+  "DFTK: ldos - kerker": {
+   "n": 48,
+   "mean_diff": -21.895833333333332,
+   "ci95": [
+    -29.208333333333332,
+    -15.520833333333334
+   ],
+   "better": 45,
+   "worse": 1,
+   "equal": 2,
+   "wilcoxon_p": 1.5559845118707795e-08,
+   "sign_p": 1.3358203432289883e-12
+  },
+  "DFTK: ldos_diel - ldos": {
+   "n": 48,
+   "mean_diff": -0.125,
+   "ci95": [
+    -0.6666666666666666,
+    0.3541666666666667
+   ],
+   "better": 13,
+   "worse": 19,
+   "equal": 16,
+   "wilcoxon_p": 1.0,
+   "sign_p": 0.37708558747544885
+  },
+  "DFTK tight: ldos - kerker": {
+   "n": 48,
+   "mean_diff": -14.083333333333334,
+   "ci95": [
+    -18.708333333333332,
+    -9.22864583333334
+   ],
+   "better": 46,
+   "worse": 1,
+   "equal": 1,
+   "wilcoxon_p": 4.316720574926318e-08,
+   "sign_p": 6.821210263296962e-13
+  },
+  "DFTK tight: ldos_diel - ldos": {
+   "n": 48,
+   "mean_diff": -0.5,
+   "ci95": [
+    -1.0,
+    -0.0625
+   ],
+   "better": 16,
+   "worse": 11,
+   "equal": 21,
+   "wilcoxon_p": 0.08806901661489978,
+   "sign_p": 0.44206833839416504
+  }
+ },
+ "by_kind": {
+  "ins_vac": {
+   "ours kerker:0.5": 31.75,
+   "ours ldos": 11.416666666666666,
+   "ours ldos_diel": 12.583333333333334,
+   "DFTK kerker:0.5": 53.416666666666664,
+   "DFTK ldos": 16.083333333333332,
+   "DFTK ldos_diel": 15.25
+  },
+  "metal_ins": {
+   "ours kerker:0.5": 20.25,
+   "ours ldos": 13.083333333333334,
+   "ours ldos_diel": 12.75,
+   "DFTK kerker:0.5": 24.916666666666668,
+   "DFTK ldos": 15.833333333333334,
+   "DFTK ldos_diel": 15.5
+  },
+  "metal_ins_vac": {
+   "ours kerker:0.5": 31.916666666666668,
+   "ours ldos": 11.666666666666666,
+   "ours ldos_diel": 12.166666666666666,
+   "DFTK kerker:0.5": 50.166666666666664,
+   "DFTK ldos": 21.0,
+   "DFTK ldos_diel": 21.666666666666668
+  },
+  "metal_vac": {
+   "ours kerker:0.5": 17.416666666666668,
+   "ours ldos": 5.5,
+   "ours ldos_diel": 6.083333333333333,
+   "DFTK kerker:0.5": 22.916666666666668,
+   "DFTK ldos": 10.916666666666666,
+   "DFTK ldos_diel": 10.916666666666666
+  }
+ },
+ "fails": {
+  "DFTK kerker:0.5": 4,
+  "DFTK kerker:0.5+tight": 0,
+  "DFTK ldos": 1,
+  "DFTK ldos+tight": 1,
+  "DFTK ldos_dftk_default": 3,
+  "DFTK ldos_diel": 1,
+  "DFTK ldos_diel+tight": 1
+ }
+}
